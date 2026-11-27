@@ -1,0 +1,14 @@
+comparison,difference,ci_low,ci_high,significant
+logistic_regression__kanon_k5 vs logistic_regression__original,-0.0010136345313691564,-0.0018600514698843106,-0.0001701033424821891,True
+logistic_regression__kanon_k10 vs logistic_regression__original,-0.0011948103730746729,-0.002060115906426019,-0.00033404415015224906,True
+logistic_regression__kanon_k25 vs logistic_regression__original,-0.0011008414358709695,-0.001961721657056262,-0.00022801604795538458,True
+logistic_regression__vae_synth vs logistic_regression__original,-0.022595536300602626,-0.026001811291790834,-0.01921525623962082,True
+logistic_regression__naive_synth vs logistic_regression__original,-0.3448547197676658,-0.3556705806921058,-0.33298119761757017,True
+logistic_regression__vae_synth vs logistic_regression__kanon_k10,-0.021400725927527953,-0.02466809974167517,-0.017998266427029664,True
+random_forest__kanon_k5 vs random_forest__original,0.0008819497738363768,-0.00014613755570185848,0.0018123512988727634,False
+random_forest__kanon_k10 vs random_forest__original,0.0012763919658891343,0.0002933701613845235,0.002184776655167811,True
+random_forest__kanon_k25 vs random_forest__original,0.0013144283998378636,0.00037648696011252923,0.002273447774336662,True
+random_forest__vae_synth vs random_forest__original,-0.025056959924171895,-0.027708455758539745,-0.02236537116712204,True
+random_forest__naive_synth vs random_forest__original,-0.3833009124955076,-0.3955063906455907,-0.3720481135251275,True
+random_forest__vae_synth vs random_forest__kanon_k10,-0.02633335189006103,-0.029326513013534273,-0.023496781683224464,True
+random_forest__original vs logistic_regression__original,0.011411177931523353,0.009289211363762512,0.013368703164403486,True

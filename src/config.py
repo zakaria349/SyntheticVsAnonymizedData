@@ -24,6 +24,7 @@ BETA = 1.0
 # Reproducibility
 SEED = 349
 TEST_SIZE = 0.30
+N_BOOTSTRAP = 1000
 
 # Columns
 TARGET = "income"  # 1 if income > 50K, else 0
